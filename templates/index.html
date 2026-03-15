@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Empathy Engine</title>
+</head>
+<body>
+
+<h2>Empathy Engine</h2>
+
+<form method="POST">
+    <textarea name="text" rows="5" cols="50" placeholder="Enter your text here"></textarea>
+    <br><br>
+    <button type="submit">Generate Voice</button>
+</form>
+
+{% if audio %}
+    <h3>Emotion Detected: {{ emotion }}</h3>
+    <audio controls>
+        <source src="/static/output.wav" type="audio/wav">
+    </audio>
+{% endif %}
+
+</body>
+</html>
